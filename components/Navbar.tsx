@@ -40,7 +40,7 @@ export default function Navbar() {
               href="#contact"
               className="ml-2 px-6 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-blue-500/25"
             >
-              Let's Talk
+              Let&apos;s Talk
             </Link>
           </div>
 

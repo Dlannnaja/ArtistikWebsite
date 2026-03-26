@@ -6,7 +6,7 @@ export default function Contact() {
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold text-white tracking-tight mb-4">Contact Us</h2>
             <p className="text-xl text-gray-300">
-              Got a project in mind? Let's bring your vision to life!
+              Got a project in mind? Let&apos;s bring your vision to life!
             </p>
           </div>
           <form action="#" method="POST" className="space-y-6">
@@ -68,7 +68,7 @@ export default function Contact() {
                 type="submit"
                 className="w-full inline-flex items-center justify-center h-14 text-base font-semibold rounded-2xl text-white bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 transition-all duration-300 shadow-lg shadow-blue-500/25 hover:shadow-blue-500/40 hover:scale-[1.02]"
               >
-                Let's Talk
+                Let&apos;s Talk
               </button>
             </div>
           </form>
